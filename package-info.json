@@ -1,0 +1,8 @@
+{
+  "name": "clojure-for-max",
+  "displayname": "Clojure for Max",
+  "version": "0.1.0",
+  "author": "ej",
+  "description": "Clojure (via SCI) inside Max's v8 object. Inspired by Scheme for Max.",
+  "max_version_min": "9.0"
+}

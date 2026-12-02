@@ -1,0 +1,15 @@
+{
+  "name": "clojure-for-max",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Clojure (SCI) inside Max's v8 object",
+  "license": "EPL-1.0",
+  "scripts": {
+    "build": "shadow-cljs release engine && node scripts/bundle.mjs",
+    "build:debug": "shadow-cljs release engine --debug && node scripts/bundle.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "devDependencies": {
+    "shadow-cljs": "3.5.15"
+  }
+}

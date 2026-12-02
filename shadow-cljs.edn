@@ -1,0 +1,8 @@
+{:source-paths ["src"]
+ :dependencies [[org.babashka/sci "0.15.60"]]
+ :builds
+ {:engine {:target :browser
+           :output-dir "build/engine"
+           :asset-path "."
+           :modules {:engine {:init-fn clojure-for-max.engine/init}}
+           :compiler-options {:output-feature-set :es2020}}}}
